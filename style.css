@@ -1,0 +1,407 @@
+.megadiv{
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    width:1200px ;
+    height:900px ;
+    
+}
+.div1{
+    width:240px ;
+    height:240px ;
+    border-radius: 8px;
+    background-color: #995DB5;
+    display: flex;
+    gap: 8px;
+    padding: 8px;
+}
+.minidiv1{
+    background-color: #F7941F;
+    width:50px ;
+    height:50px ;
+    border-radius: 4px;
+    border: 1px solid black;
+}
+.minidiv2{
+    background-color: #F7941F;
+    width:50px ;
+    height:50px ;
+    border-radius: 4px;
+    border: 1px solid black;
+}
+.minidiv3{
+    background-color: #F7941F;
+    width:50px ;
+    height:50px ;
+    border-radius: 4px;
+    border: 1px solid black;
+}
+.div2{
+    width:240px ;
+    height: 240px;
+    border-radius: 8px;
+    background-color: #995DB5;
+    display: flex;
+    gap: 8px;
+    flex-direction: column;
+    padding: 8px;
+    
+}
+.minidiv4{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+
+}
+.minidiv5{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv6{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.div3{
+    width:240px ;
+    height: 240px;
+    border-radius: 8px;
+    background-color: #995DB5;
+    flex-direction: column;
+    padding: 8px; 
+    display: flex;
+    gap: 8px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: flex-start;
+
+}
+.minidiv7{
+    background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+
+}
+.minidiv8{
+    background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+
+.minidiv9{
+    background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv10{
+    background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv11{
+    background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;}
+
+
+.div4{
+    width:240px ;
+    height: 240px;
+    border-radius: 8px;
+    background-color: #995DB5;
+    display: flex;
+    gap: 45px;
+    padding: 8px;
+}
+.minidiv12{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv13{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv14{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.div5{
+      width:240px ;
+    height:240px ;
+    border-radius: 8px;
+    background-color: #995DB5;
+    display: flex;
+    gap: 8px;
+    padding: 8px; 
+}
+.minidiv15{
+    background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv16{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv17{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.div6{
+       width:240px ;
+    height:240px ;
+    border-radius: 8px;
+    background-color: #995DB5;
+    display: flex;
+    gap: 8px;
+    padding: 8px;
+    flex-wrap: wrap;
+    
+    flex-direction: row-reverse;
+    
+}
+.minidiv18{
+    background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv19{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv20{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.div7{
+      width:240px ;
+    height:240px ;
+    border-radius: 8px;
+    background-color: #995DB5;
+    display: flex;
+    gap: 8px;
+    padding: 8px;
+    justify-content: center;
+    
+}
+.minidiv21{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv22{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv23{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.div8{
+    width:240px ;
+    height:240px ;
+    border-radius: 8px;
+    background-color: #995DB5;
+    display: flex;
+    gap: 45px;
+    padding: 8px;   
+}
+.minidiv24{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv25{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv26{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.div9{
+      width:240px ;
+    height:240px ;
+    border-radius: 8px;
+    background-color: #995DB5;
+    display: flex;
+    gap: 8px;
+    padding: 8px;
+}
+.minidiv27{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv28{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv29{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.div10{
+         width:240px ;
+    height:240px ;
+    border-radius: 8px;
+    background-color: #995DB5;
+    display: flex;
+    gap: 8px;
+    padding: 8px;
+                flex-wrap: wrap-reverse; }
+
+                
+.minidiv30{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv31{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv32{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.div11{
+        width:240px ;
+    height:240px ;
+    border-radius: 8px;
+    background-color: #995DB5;
+    display: flex;
+    gap: 8px;
+    padding: 8px;
+    align-items: center;
+    
+    
+}
+.minidiv33{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv34{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv35{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.div12{
+     width:240px ;
+    height:240px ;
+    border-radius: 8px;
+    background-color: #995DB5;
+    display: flex;
+    gap: 30px;
+    padding: 8px; 
+    justify-content: center;
+}
+.minidiv36{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv37{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
+.minidiv38{
+background-color: #F7941F;
+width:50px ;
+height:50px ;
+border-radius: 4px;
+border: 1px solid black;
+}
